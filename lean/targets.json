@@ -24,6 +24,30 @@
           "value": "五边形格是模格的禁子格。本题检验有界 q-超凸 T₀ 拟度量空间的特化格是否必为模格。"
         }
       },
+      "review": {
+        "boundary_cases": "The set of triples includes the empty family, for which the required witness gives nonemptiness. Arbitrary nonnegative radii include 0 and repeated centers with different radii.",
+        "correspondence": {
+          "conclusion": "An injective Fin 5 witness with strict chain o < a < b < u and branch o < c < u, with ambient greatest lower bounds o and least upper bounds u for the two cross pairs.",
+          "correspondence": "Sets of center and radii triples encode the range of any indexed family, and their elements index the converse family. Strictness follows from injectivity and mutual zero separation. For comparable pairs the usual meet and join are the endpoints. The two remaining pairs have explicitly stated ambient extrema.",
+          "definitions": "Section 2 and equation (1) give finite-valued T₀ quasi-metrics, the zero-distance order, and compatibility for two sets of radii. Corollary 3.5 gives the complete lattice for a bounded space.",
+          "hypotheses": "The target imposes nonnegativity, zero diagonal, a directed triangle inequality, mutual zero separation, a uniform real upper bound and q-hyperconvexity on the same existentially quantified distance.",
+          "reviewer": "site-review-b6gzXzk_F2Yi4XHNbLReO7lOuw5tXYKhigE4mXYoPIs",
+          "scope": "The existential clause over all bounded q-hyperconvex T₀ quasi-metric spaces is the entire frozen target. The Isbell-hull modularity question fixes the equilateral three-point space.",
+          "source_statement": "The final “or more generally” clause of §8, Problem 8.4, printed and PDF p. 18, asks about some bounded q-hyperconvex space. https://arxiv.org/html/2611.32417v2#S8.Thmtheorem4"
+        },
+        "dependencies": "The target imports Mathlib real numbers and order bounds. It reduces the lattice conditions to extrema in the zero-distance order and uses no external research declaration.",
+        "domains": "A carrier in Lean Type, a finite real-valued distance and arbitrary sets of triples in X × ℝ × ℝ. The real cube witness fits Type and the indexing by a set of triples captures unrestricted families.",
+        "evidence": {
+          "audit_sha256": "603a02ce2fc96e5686128c9d3db23e95a0a00a29fc784caacde58c9f96a84af6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "27dd4056f3230b3778d17cb68ed5c369521bd6b1dec75f7869d3f9f0536cff74"
+        },
+        "nonvacuity": "Five distinct points are required even for the smallest possible witness. The explicit retracted real cube example satisfies the hypotheses with distance bound 1.",
+        "preparer": "site-publication-26407bbb9f7eaa7f5334bf0f3b1c7824a19cc38d",
+        "reviewer": "site-review-b6gzXzk_F2Yi4XHNbLReO7lOuw5tXYKhigE4mXYoPIs",
+        "source_sha256": "a3e499620263c9f71113bb44a516e6f7268053bc014dff2219c39a76df3f42d8",
+        "target_digest": "08f0b0dea477f2521cb974b83bb23d3d71d215f2b56175281fd645ec8b9c8102"
+      },
       "source": {
         "authors": [
           "Collins Amburo Agyingi",
@@ -35,7 +59,7 @@
         "revision": "26407bbb9f7eaa7f5334bf0f3b1c7824a19cc38d",
         "sha256": "a3e499620263c9f71113bb44a516e6f7268053bc014dff2219c39a76df3f42d8"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "08f0b0dea477f2521cb974b83bb23d3d71d215f2b56175281fd645ec8b9c8102"
     }
   }
