@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The whole carrier is bounded by one upper bound valid for all ordered distances.",
+      "clause": "existence",
+      "conclusion": "ContainsPentagon holds for that distance.",
+      "definitions": "Section 2 and Corollary 3.5 define the zero-distance order and its complete lattice under boundedness.",
+      "dependencies": "The source identifies a bounded specialization order as a complete lattice.",
+      "hypotheses": "BoundedT0 and QHyperconvex apply to the same distance.",
+      "nonvacuity": "The injection requires five distinct points.",
+      "quantifiers": "There exists one carrier and one real-valued distance satisfying all three predicates.",
+      "scope_and_credit": "Agyingi and Gaba, arXiv:2611.32417v2, p. 18, Problem 8.4, final clause.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Distance zero may hold in one direction.",
+      "clause": "metric",
+      "conclusion": "Mutual zero separation with the triangle inequality makes d(x,y)=0 a partial order.",
+      "definitions": "BoundedT0 is nonnegativity, zero diagonal, directed triangle inequality, mutual zero separation and boundedness.",
+      "dependencies": "Mathlib real order and arithmetic.",
+      "hypotheses": "Distance takes values in the reals and is constrained to be nonnegative.",
+      "nonvacuity": "The distance bound in the independently checked witness is 1.",
+      "quantifiers": "Metric axioms quantify over all ordered points, with one existential upper bound.",
+      "scope_and_credit": "Agyingi and Gaba, §2 and Corollary 3.5.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Empty and infinite families, zero radii and repeated centers are covered.",
+      "clause": "hyperconvexity",
+      "conclusion": "A single common point z lies in every forward and backward ball.",
+      "definitions": "Section 2, equation (1), uses d(xᵢ,xⱼ) ≤ rᵢ+sⱼ and the intersection of forward and backward balls.",
+      "dependencies": "An indexed family and its range set of triples give the same conditions and conclusion.",
+      "hypotheses": "The radii are nonnegative and ordered-pair compatibility uses the forward radius of the first center and the backward radius of the second.",
+      "nonvacuity": "For an empty family the target still requires a point of X.",
+      "quantifiers": "For any set of centers with two nonnegative radii each, compatibility holds for every ordered pair.",
+      "scope_and_credit": "Agyingi and Gaba, §2, equation (1).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Comparability of either cross pair would contradict its stated ambient bounds and injectivity.",
+      "clause": "ambient-sublattice",
+      "conclusion": "Both cross pairs have ambient meet 0 and join 4. Every other pair is comparable and its meet and join stay in the five points.",
+      "definitions": "Order is d(x,y)=0. The pentagon has chain 0<1<2<4 and branch 0<3<4.",
+      "dependencies": "IsGLB and IsLUB encode the actual ambient meet and join operations.",
+      "hypotheses": "Distinctness makes each asserted comparable step strict. The cross pairs are {1,3} and {2,3}.",
+      "nonvacuity": "Five explicit vertices of the retracted cube realize the target.",
+      "quantifiers": "There is an injective map from Fin 5. Each cross-pair bound quantifies over the entire carrier.",
+      "scope_and_credit": "The general pentagon clause is due to Agyingi and Gaba. Proposition 5.3 of the paper concerns the diamond M₃.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "27dd4056f3230b3778d17cb68ed5c369521bd6b1dec75f7869d3f9f0536cff74",
+  "repository": "lean4human/L4H-20261209-010218-39A2-AgyingiGaba84GeneralPentagonSublattice",
+  "reviewer_operation": "site-review-b6gzXzk_F2Yi4XHNbLReO7lOuw5tXYKhigE4mXYoPIs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The two languages, frozen manuscript and formal target retain the existential scope in the last clause of Problem 8.4. The stated finite T₀ quasi-metric, uniform boundedness, full real-radius equation (1), zero-distance order and binary ambient lattice operations exhaust this clause. Corollary 3.5 explains why the ambient order is a lattice. Both authors and the fixed version are explicit.",
+  "source_digest": "a3e499620263c9f71113bb44a516e6f7268053bc014dff2219c39a76df3f42d8",
+  "target_id": "proposition"
+}

@@ -1,0 +1,94 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Does there exist a bounded \\(q\\)-hyperconvex \\(T_0\\) quasi-metric space \\((X,d)\\) whose specialization order \\(x\\le_d y\\iff d(x,y)=0\\) contains the pentagon lattice \\(N_5\\) as a sublattice?",
+      "id": "existence",
+      "lean_fragment": "def wishpool_target_prop : Prop :=",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The quasi-metric takes finite nonnegative real values, has zero diagonal and satisfies the directed triangle inequality. The \\(T_0\\) condition says that \\(d(x,y)=d(y,x)=0\\) implies \\(x=y\\). Boundedness means a common finite bound on all ordered distances.",
+      "id": "metric",
+      "lean_fragment": "def AgyingiGabaGeneralN5.BoundedT0",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "For any family of centers \\(x_i\\) and nonnegative radii \\(r_i,s_i\\), \\(q\\)-hyperconvexity requires that \\(d(x_i,x_j)\\le r_i+s_j\\) for all \\(i,j\\) implies the existence of \\(z\\in X\\) with \\(d(x_i,z)\\le r_i\\) and \\(d(z,x_i)\\le s_i\\) for every \\(i\\).",
+      "id": "hyperconvexity",
+      "lean_fragment": "def AgyingiGabaGeneralN5.QHyperconvex",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Concretely, the five distinct elements \\(o,a,b,c,u\\) must satisfy \\(o<_d a<_d b<_d u\\) and \\(o<_d c<_d u\\). In the entire specialization lattice, each of the pairs \\(\\{a,c\\}\\) and \\(\\{b,c\\}\\) must have meet \\(o\\) and join \\(u\\).",
+      "id": "ambient-sublattice",
+      "lean_fragment": "def AgyingiGabaGeneralN5.ContainsPentagon",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-26407bbb9f7eaa7f5334bf0f3b1c7824a19cc38d",
+  "reading": {
+    "en": {
+      "contribution": "The Lean target asks for a bounded q-hyperconvex T₀ quasi-metric space and an injective five-point witness with the pentagon meet and join operations computed in the whole specialization order.",
+      "credit": "Collins Amburo Agyingi and Yaé Ulrich Gaba posed the question in arXiv:2611.32417v2, §8, p. 18. Their Proposition 5.3 exhibits the diamond M₃ in the equilateral three-point Isbell hull. Agyingi, Haihambo and Künzi (2013), §6, Proposition 38, identify the binary-valued part of the natural quasi-metric hull with the Dedekind–MacNeille completion. Applying the minimal-pair equations to the natural quasi-metric of N₅ additionally verifies preservation of both binary operations in the full hull.",
+      "motivation": "The pentagon N₅ detects failure of modularity among lattices. The general clause of Problem 8.4 asks whether this obstruction can occur in a bounded q-hyperconvex specialization lattice.",
+      "statement": "Does there exist a bounded \\(q\\)-hyperconvex \\(T_0\\) quasi-metric space \\((X,d)\\) whose specialization order \\(x\\le_d y\\iff d(x,y)=0\\) contains the pentagon lattice \\(N_5\\) as a sublattice?\n\nConcretely, the five distinct elements \\(o,a,b,c,u\\) must satisfy \\(o<_d a<_d b<_d u\\) and \\(o<_d c<_d u\\). In the entire specialization lattice, each of the pairs \\(\\{a,c\\}\\) and \\(\\{b,c\\}\\) must have meet \\(o\\) and join \\(u\\).",
+      "title": "Does the pentagon lattice occur in a bounded q-hyperconvex quasi-metric space?"
+    },
+    "zh": {
+      "contribution": "Lean 目标要求构造一个有界 q-超凸 T₀ 拟度量空间及五个互异点，并在全体特化序中核对其五边形格的交运算与并运算。",
+      "credit": "Collins Amburo Agyingi 和 Yaé Ulrich Gaba 在 arXiv:2611.32417v2 第 8 节第 18 页提出本题。原论文命题 5.3 给出等边三点 Isbell 壳中的菱形格 M₃。Agyingi、Haihambo 和 Künzi 在 2013 年论文第 6 节命题 38 中把自然拟度量壳的二值部分与 Dedekind–MacNeille 完备化对应起来。把极小函数对方程应用于 N₅ 的自然拟度量，可进一步验证其在全壳中保交和保并。",
+      "motivation": "五边形格 N₅ 是模律失效的判据。问题 8.4 的一般性子问询问有界 q-超凸空间的特化格能否包含这个子格。",
+      "statement": "是否存在有界 \\(q\\)-超凸 \\(T_0\\) 拟度量空间 \\((X,d)\\)，使得它的特化序 \\(x\\le_d y\\iff d(x,y)=0\\) 包含一个同构于五边形格 \\(N_5\\) 的子格？\n\n具体而言，五个互异元素 \\(o,a,b,c,u\\) 满足 \\(o<_d a<_d b<_d u\\) 和 \\(o<_d c<_d u\\)。在整个特化格中，\\(\\{a,c\\}\\) 和 \\(\\{b,c\\}\\) 两对元素的交都须为 \\(o\\)，并都须为 \\(u\\)。",
+      "title": "五边形格能否出现在有界 q-超凸拟度量空间的特化序中？"
+    }
+  },
+  "repository": "lean4human/L4H-20261209-010218-39A2-AgyingiGaba84GeneralPentagonSublattice",
+  "review_scope": {
+    "boundary_cases": "The set of triples includes the empty family, for which the required witness gives nonemptiness. Arbitrary nonnegative radii include 0 and repeated centers with different radii.",
+    "correspondence": {
+      "conclusion": "An injective Fin 5 witness with strict chain o < a < b < u and branch o < c < u, with ambient greatest lower bounds o and least upper bounds u for the two cross pairs.",
+      "correspondence": "Sets of center and radii triples encode the range of any indexed family, and their elements index the converse family. Strictness follows from injectivity and mutual zero separation. For comparable pairs the usual meet and join are the endpoints. The two remaining pairs have explicitly stated ambient extrema.",
+      "definitions": "Section 2 and equation (1) give finite-valued T₀ quasi-metrics, the zero-distance order, and compatibility for two sets of radii. Corollary 3.5 gives the complete lattice for a bounded space.",
+      "hypotheses": "The target imposes nonnegativity, zero diagonal, a directed triangle inequality, mutual zero separation, a uniform real upper bound and q-hyperconvexity on the same existentially quantified distance.",
+      "reviewer": "site-review-b6gzXzk_F2Yi4XHNbLReO7lOuw5tXYKhigE4mXYoPIs",
+      "scope": "The existential clause over all bounded q-hyperconvex T₀ quasi-metric spaces is the entire frozen target. The Isbell-hull modularity question fixes the equilateral three-point space.",
+      "source_statement": "The final “or more generally” clause of §8, Problem 8.4, printed and PDF p. 18, asks about some bounded q-hyperconvex space. https://arxiv.org/html/2611.32417v2#S8.Thmtheorem4"
+    },
+    "dependencies": "The target imports Mathlib real numbers and order bounds. It reduces the lattice conditions to extrema in the zero-distance order and uses no external research declaration.",
+    "domains": "A carrier in Lean Type, a finite real-valued distance and arbitrary sets of triples in X × ℝ × ℝ. The real cube witness fits Type and the indexing by a set of triples captures unrestricted families.",
+    "nonvacuity": "Five distinct points are required even for the smallest possible witness. The explicit retracted real cube example satisfies the hypotheses with distance bound 1.",
+    "preparer": "site-publication-26407bbb9f7eaa7f5334bf0f3b1c7824a19cc38d",
+    "reviewer": "site-review-b6gzXzk_F2Yi4XHNbLReO7lOuw5tXYKhigE4mXYoPIs",
+    "source_sha256": "a3e499620263c9f71113bb44a516e6f7268053bc014dff2219c39a76df3f42d8",
+    "target_digest": "08f0b0dea477f2521cb974b83bb23d3d71d215f2b56175281fd645ec8b9c8102"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Collins Amburo Agyingi",
+      "Yaé Ulrich Gaba"
+    ],
+    "locator": "Section 8, Problem 8.4, p. 18, the final clause beginning “or more generally of the specialization order”. See §2, equation (1), for the definitions.",
+    "path": "README.md",
+    "prior_credit": "Agyingi and Gaba pose the general pentagon question in Problem 8.4. Theorem 5.3 of the same paper supplies the diamond M₃ in the particular Isbell hull of the equilateral three-point space.",
+    "revision": "26407bbb9f7eaa7f5334bf0f3b1c7824a19cc38d",
+    "sha256": "a3e499620263c9f71113bb44a516e6f7268053bc014dff2219c39a76df3f42d8"
+  },
+  "source_digest": "a3e499620263c9f71113bb44a516e6f7268053bc014dff2219c39a76df3f42d8",
+  "sources": {
+    "README.md": {
+      "sha256": "a3e499620263c9f71113bb44a516e6f7268053bc014dff2219c39a76df3f42d8"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Real.Basic\nimport Mathlib.Order.Bounds.Basic\n\n/-- The bounded, finite-valued T₀ quasi-metric axioms from Section 2. -/\ndef AgyingiGabaGeneralN5.BoundedT0 {X : Type} (d : X → X → ℝ) : Prop :=\n  (∀ x y, 0 ≤ d x y) ∧\n  (∀ x, d x x = 0) ∧\n  (∀ x y z, d x z ≤ d x y + d y z) ∧\n  (∀ x y, d x y = 0 → d y x = 0 → x = y) ∧\n  (∃ M : ℝ, ∀ x y, d x y ≤ M)\n\n/-- Section 2, equation (1). A set of triples records the range of the family\nof centers, forward radii and backward radii, including an empty family. -/\ndef AgyingiGabaGeneralN5.QHyperconvex {X : Type} (d : X → X → ℝ) : Prop :=\n  ∀ S : Set (X × ℝ × ℝ),\n    (∀ p ∈ S, 0 ≤ p.2.1 ∧ 0 ≤ p.2.2) →\n    (∀ p ∈ S, ∀ q ∈ S, d p.1 q.1 ≤ p.2.1 + q.2.2) →\n    ∃ z : X, ∀ p ∈ S, d p.1 z ≤ p.2.1 ∧ d z p.1 ≤ p.2.2\n\n/-- A pentagon with chain indices 0 < 1 < 2 < 4 and the other branch at 3.\nThe bounds for each cross pair are taken in the entire ambient order. -/\ndef AgyingiGabaGeneralN5.ContainsPentagon {X : Type} (d : X → X → ℝ) : Prop :=\n  letI : LE X := ⟨fun x y => d x y = 0⟩\n  ∃ e : Fin 5 ↪ X,\n    e 0 ≤ e 1 ∧ e 1 ≤ e 2 ∧ e 2 ≤ e 4 ∧\n    e 0 ≤ e 3 ∧ e 3 ≤ e 4 ∧\n    IsGLB ({e 1, e 3} : Set X) (e 0) ∧\n    IsGLB ({e 2, e 3} : Set X) (e 0) ∧\n    IsLUB ({e 1, e 3} : Set X) (e 4) ∧\n    IsLUB ({e 2, e 3} : Set X) (e 4)\n\n/-- Agyingi and Gaba, arXiv:2611.32417v2, Problem 8.4, the more general question. -/\ndef wishpool_target_prop : Prop :=\n  ∃ (X : Type) (d : X → X → ℝ),\n    AgyingiGabaGeneralN5.BoundedT0 d ∧\n    AgyingiGabaGeneralN5.QHyperconvex d ∧\n    AgyingiGabaGeneralN5.ContainsPentagon d\n",
+    "state": "preparing",
+    "target_digest": "08f0b0dea477f2521cb974b83bb23d3d71d215f2b56175281fd645ec8b9c8102"
+  },
+  "target_id": "proposition"
+}
